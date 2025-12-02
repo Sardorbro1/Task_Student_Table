@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+
+h1 {
+    text-align: center;
+    padding: 30px 20px 10px;
+    font-size: 2.5rem;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #764ba2;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.table-container {
+    padding: 0 30px 30px;
+    overflow-x: auto;
+}
+
+.student-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 1rem;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.student-table thead {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+}
+
+.student-table th {
+    padding: 18px 15px;
+    text-align: left;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.student-table td {
+    padding: 16px 15px;
+    border-bottom: 1px solid #eee;
+    transition: all 0.3s;
+}
+
+.student-table tbody tr:hover {
+    background-color: #f8f5ff;
+    transform: scale(1.01);
+}
+
+.student-table tbody tr:nth-child(even) {
+    background-color: #faf8ff;
+}
+
+.student-table td[contenteditable="true"] {
+    outline: none;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    padding: 8px;
+    transition: all 0.3s;
+}
+
+.student-table td[contenteditable="true"]:focus {
+    background-color: #e0d8ff;
+    border-color: #764ba2;
+    box-shadow: 0 0 0 3px rgba(118, 75, 162, 0.2);
+}
+
+.actions {
+    text-align: center;
+}
+
+.actions button {
+    background: none;
+    border: none;
+    font-size: 1.1rem;
+    cursor: pointer;
+    padding: 8px;
+    margin: 0 5px;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.edit-btn {
+    color: #667eea;
+}
+
+.edit-btn:hover {
+    background-color: #e0e7ff;
+    transform: scale(1.2);
+}
+
+.delete-btn {
+    color: #e74c3c;
+}
+
+.delete-btn:hover {
+    background-color: #ffe0e0;
+    transform: scale(1.2);
+}
+
+.add-row {
+    text-align: center;
+    padding: 30px;
+}
+
+.btn-add {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    font-size: 1.1rem;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+    transition: all 0.3s;
+    font-weight: 600;
+}
+
+.btn-add:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(102, 126, 234, 0.6);
+}
+
+.btn-add i {
+    margin-right: 10px;
+}
+
+@media (max-width: 768px) {
+    .student-table th,
+    .student-table td {
+        padding: 12px 8px;
+        font-size: 0.9rem;
+    }
+    
+    h1 { font-size: 2rem; }
+}

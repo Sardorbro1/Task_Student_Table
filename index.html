@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Registration List</h1>
+        <p class="subtitle">2025 - Academic Year</p>
+
+        <div class="table-container">
+            <table class="student-table">
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Full Name</th>
+                        <th>Course</th>
+                        <th>Student ID</th>
+                        <th>Year</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td contenteditable="true">Abdullaev Jasurbek</td>
+                        <td contenteditable="true">Computer Science</td>
+                        <td contenteditable="true">CS2025-001</td>
+                        <td contenteditable="true">2025</td>
+                        <td class="actions">
+                            <button class="edit-btn"><i class="fas fa-edit"></i></button>
+                            <button class="delete-btn"><i class="fas fa-trash"></i></button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td contenteditable="true">Olimova Madina</td>
+                        <td contenteditable="true">Business Administration</td>
+                        <td contenteditable="true">BA2025-002</td>
+                        <td contenteditable="true">2025</td>
+                        <td class="actions">
+                            <button class="edit-btn"><i class="fas fa-edit"></i></button>
+                            <button class="delete-btn"><i class="fas fa-trash"></i></button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td contenteditable="true">Karimov Sardor</td>
+                        <td contenteditable="true">Information Technology</td>
+                        <td contenteditable="true">IT2025-003</td>
+                        <td contenteditable="true">2025</td>
+                        <td class="actions">
+                            <button class="edit-btn"><i class="fas fa-edit"></i></button>
+                            <button class="delete-btn"><i class="fas fa-trash"></i></button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td contenteditable="true">Saidova Gulnoza</td>
+                        <td contenteditable="true">English Philology</td>
+                        <td contenteditable="true">EP2025-004</td>
+                        <td contenteditable="true">2025</td>
+                        <td class="actions">
+                            <button class="edit-btn"><i class="fas fa-edit"></i></button>
+                            <button class="delete-btn"><i class="fas fa-trash"></i></button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td contenteditable="true">Rahimov Aziz</td>
+                        <td contenteditable="true">Law</td>
+                        <td contenteditable="true">LW2025-005</td>
+                        <td contenteditable="true">2025</td>
+                        <td class="actions">
+                            <button class="edit-btn"><i class="fas fa-edit"></i></button>
+                            <button class="delete-btn"><i class="fas fa-trash"></i></button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="add-row">
+            <button id="addRowBtn" class="btn-add">
+                <i class="fas fa-plus"></i> Add New Student
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
